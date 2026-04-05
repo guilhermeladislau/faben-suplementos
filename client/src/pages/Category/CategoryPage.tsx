@@ -21,7 +21,7 @@ export default function CategoryPage({ onAddToCart }: CategoryPageProps) {
     const fetchProducts = async () => {
       try {
         setLoading(true);
-        const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
+        const apiUrl = import.meta.env.VITE_API_URL || '/api';
         const response = await fetch(`${apiUrl}/products`);
         const data = await response.json();
         

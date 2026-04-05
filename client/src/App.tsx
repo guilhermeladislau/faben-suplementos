@@ -41,7 +41,7 @@ function AppContent() {
   useEffect(() => {
     const fetchInitialData = async () => {
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
+        const apiUrl = import.meta.env.VITE_API_URL || '/api';
         const response = await fetch(`${apiUrl}/products`);
         const data = await response.json();
         setProducts(data);
