@@ -1,0 +1,251 @@
+[
+  {
+    "id": 1,
+    "name": "Whey Protein Isolate - 900g",
+    "description": "24g de proteína pura por dose. Filtragem máxima para absorção imediata.",
+    "price": 189.9,
+    "category": "proteina",
+    "brand": "Max Titanium",
+    "image_url": "https://images.unsplash.com/photo-1593095183571-2d5ff1e46358?q=80&w=800&auto=format&fit=crop",
+    "badge": "Mais vendido"
+  },
+  {
+    "id": 2,
+    "name": "Creatina Monoidratada Pura - 300g",
+    "description": "100% pura. Aumente sua força e volume muscular com pureza farmacêutica.",
+    "price": 89.9,
+    "category": "creatina",
+    "brand": "Growth",
+    "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Pré-Treino Explosive Punch",
+    "description": "Foco mental e vasodilatação. A energia que falta para o seu último set.",
+    "price": 124.5,
+    "category": "pre-treino",
+    "brand": "IntegralMedica",
+    "image_url": "https://images.unsplash.com/photo-1541534741688-6078c64b52d3?q=80&w=800&auto=format&fit=crop",
+    "badge": "Novo"
+  },
+  {
+    "id": 4,
+    "name": "BCAA Amino Recovery 2:1:1",
+    "description": "Recuperação muscular acelerada e redução da fadiga pós-treino intenso.",
+    "price": 59.9,
+    "category": "aminoacidos",
+    "brand": "Probiotica",
+    "image_url": "https://images.unsplash.com/photo-1594498653385-d5172c532c00?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Multivitamínico Daily Health",
+    "description": "Complexo completo de vitaminas e minerais para fortalecer sua imunidade.",
+    "price": 45.9,
+    "category": "vitaminas",
+    "brand": "Vitafor",
+    "image_url": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Termogênico Burn Max 60 Caps",
+    "description": "Acelere seu metabolismo e queime gordura de forma eficiente e segura.",
+    "price": 79.9,
+    "category": "termogenicos",
+    "brand": "Black Skull",
+    "image_url": "https://images.unsplash.com/photo-1610725666282-443b01a3d228?q=80&w=800&auto=format&fit=crop",
+    "badge": "Promoção"
+  },
+  {
+    "id": 7,
+    "name": "Whey Vegano Ervilha & Arroz",
+    "description": "Proteína vegetal de alta qualidade. Sem glúten e sem lactose.",
+    "price": 149.9,
+    "category": "vegano",
+    "brand": "Essential",
+    "image_url": "https://images.unsplash.com/photo-1598971861713-54ad16a7e72e?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 8,
+    "name": "Omega 3 Ultra Concentrado",
+    "description": "Saúde cardiovascular e cognitiva. EPA e DHA em altas concentrações.",
+    "price": 68.5,
+    "category": "vitaminas",
+    "brand": "Growth",
+    "image_url": "https://images.unsplash.com/photo-1550575118-20092c682025?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 9,
+    "name": "Coqueteleira Shaker Pro 600ml",
+    "description": "Com rede de mistura e trava de segurança. Design ergonômico.",
+    "price": 25.0,
+    "category": "acessorios",
+    "brand": "Generic",
+    "image_url": "https://images.unsplash.com/photo-1593095183571-2d5ff1e46358?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 10,
+    "name": "Pasta de Amendoim Integral 1kg",
+    "description": "Fonte de gorduras boas e proteínas. Sem adição de açúcar.",
+    "price": 34.9,
+    "category": "outros",
+    "brand": "Dr. Peanut",
+    "image_url": "https://images.unsplash.com/photo-1590301157890-4810ed352733?q=80&w=800&auto=format&fit=crop",
+    "badge": "Oferta"
+  },
+  {
+    "id": 11,
+    "name": "Glutamina Pure 300g",
+    "description": "Auxilia na saúde intestinal e na recuperação do sistema imunológico.",
+    "price": 55.0,
+    "category": "recuperacao",
+    "brand": "Max Titanium",
+    "image_url": "https://images.unsplash.com/photo-1594498653385-d5172c532c00?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 12,
+    "name": "Hipercalórico Mass Gainer 3kg",
+    "description": "Ganho de peso e massa muscular de forma rápida e nutritiva.",
+    "price": 95.9,
+    "category": "proteina",
+    "brand": "IntegralMedica",
+    "image_url": "https://images.unsplash.com/photo-1579722820308-d74e5719d38f?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 13,
+    "name": "Whey Protein Concentrado - 1kg",
+    "description": "O clássico custo-benefício. Alta concentração proteica para seus ganhos diários.",
+    "price": 99.9,
+    "category": "proteina",
+    "brand": "Growth",
+    "image_url": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?q=80&w=800&auto=format&fit=crop",
+    "badge": "Melhor Preço"
+  },
+  {
+    "id": 14,
+    "name": "Creatina Creapure - 250g",
+    "description": "Selo de pureza alemão Creapure. A creatina mais confiável do mundo.",
+    "price": 115.0,
+    "category": "creatina",
+    "brand": "Max Titanium",
+    "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 15,
+    "name": "Pré-Treino Panic - 300g",
+    "description": "Energia explosiva e foco intenso. Ideal para treinos de alta performance.",
+    "price": 109.9,
+    "category": "pre-treino",
+    "brand": "Adaptogen",
+    "image_url": "https://images.unsplash.com/photo-1541534741688-6078c64b52d3?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 16,
+    "name": "ZMA Max - 90 Cápsulas",
+    "description": "Combinação de Zinco, Magnésio e Vitamina B6 para suporte hormonal e recuperação.",
+    "price": 49.9,
+    "category": "vitaminas",
+    "brand": "Max Titanium",
+    "image_url": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 17,
+    "name": "Melatonina Sleep - 60 Cáps",
+    "description": "Auxilia na qualidade do sono e no ciclo circadiano. 0,21mg por porção.",
+    "price": 35.0,
+    "category": "vitaminas",
+    "brand": "Probiotica",
+    "image_url": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 18,
+    "name": "Luvas para Musculação Pro",
+    "description": "Proteção e aderência superior para seus treinos pesados. Material durável.",
+    "price": 45.0,
+    "category": "acessorios",
+    "brand": "Generic",
+    "image_url": "https://images.unsplash.com/photo-1583473848861-f4ae962b80a8?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 19,
+    "name": "Cinto de Musculação Couro",
+    "description": "Suporte lombar extra para agachamentos e levantamento terra. Máxima segurança.",
+    "price": 129.9,
+    "category": "acessorios",
+    "brand": "Generic",
+    "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 20,
+    "name": "Barrinha Protein Crunch (C/12)",
+    "description": "Lanche prático e proteico. 15g de proteína por barra. Caixa com 12 unidades.",
+    "price": 72.0,
+    "category": "proteina",
+    "brand": "IntegralMedica",
+    "image_url": "https://images.unsplash.com/photo-1622484211148-7115262f2178?q=80&w=800&auto=format&fit=crop",
+    "badge": "Lançamento"
+  },
+  {
+    "id": 21,
+    "name": "Colágeno Hidrolisado - 200g",
+    "description": "Saúde da pele, cabelos, unhas e articulações. Altamente biodisponível.",
+    "price": 85.9,
+    "category": "vitaminas",
+    "brand": "Vitafor",
+    "image_url": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 22,
+    "name": "Termo Plus - Termogênico",
+    "description": "Ação termogênica potente com mix de vitaminas e minerais.",
+    "price": 98.0,
+    "category": "termogenicos",
+    "brand": "Vitafor",
+    "image_url": "https://images.unsplash.com/photo-1610725666282-443b01a3d228?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 23,
+    "name": "Creatina Turbo - 300g",
+    "description": "Creatina monoidratada com maltodextrina para rápida absorção e energia.",
+    "price": 75.0,
+    "category": "creatina",
+    "brand": "Black Skull",
+    "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 24,
+    "name": "BCAA 2:1:1 - 120 Cáps",
+    "description": "Auxilia na síntese proteica e na proteção contra o catabolismo muscular.",
+    "price": 42.9,
+    "category": "aminoacidos",
+    "brand": "Growth",
+    "image_url": "https://images.unsplash.com/photo-1594498653385-d5172c532c00?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 25,
+    "name": "Whey Gourmet - 900g",
+    "description": "O melhor sabor do mercado com altíssima qualidade proteica.",
+    "price": 159.0,
+    "category": "proteina",
+    "brand": "Series",
+    "image_url": "https://images.unsplash.com/photo-1593095183571-2d5ff1e46358?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 26,
+    "name": "Albumina Naturovos - 500g",
+    "description": "Proteína da clara do ovo de lenta absorção. Ideal para o período noturno.",
+    "price": 64.9,
+    "category": "proteina",
+    "brand": "Naturovos",
+    "image_url": "https://images.unsplash.com/photo-1598971861713-54ad16a7e72e?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 27,
+    "name": "Magnésio Dimalato - 60 Cáps",
+    "description": "Alta absorção de magnésio para suporte muscular e redução de câimbras.",
+    "price": 38.0,
+    "category": "vitaminas",
+    "brand": "Growth",
+    "image_url": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?q=80&w=800&auto=format&fit=crop"
+  }
+]
